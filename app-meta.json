@@ -1,0 +1,198 @@
+{
+  "schema_version": "1.0",
+  "slug": "photo-archive",
+  "name": "Photo Archive",
+  "role": "Preserve your memories.",
+  "category": "Photo Archiving & Preservation",
+  "badge": "For macOS",
+  "version": "1.0.129",
+  "build": "129",
+  "min_macos": "12.0",
+  "platform_label": "macOS 12 (Monterey) or later",
+  "architecture": "Apple Silicon (M1 or newer)",
+  "price_usd": "29.90",
+  "trial_days": 7,
+  "updated_at": "2026-12-24",
+  "product_url": "https://nelsoncode.com/products/photo-archive/",
+  "support_url": "https://nelsoncode.com/support/photo-archive/",
+  "download_url": "https://nelsoncode.com/download/",
+  "seo": {
+    "title": "Photo Archive for Mac – Rescue & Archive Photos | Nelson Code",
+    "description": "Rescue and archive photos, Live Photos, and videos from legacy iPhoto/Photos libraries, old folders, and iCloud into organized external storage with an offline gallery."
+  },
+  "marketing": {
+    "hero_title": "Preserve your memories.",
+    "tagline": "Rescue photos, Live Photos, and videos from legacy libraries, old folders, and iCloud into organized storage you own.",
+    "short_desc": "A dedicated Mac app for rescuing and archiving photos, Live Photos, and videos from three sources into organized external drives with a built-in offline gallery.",
+    "situation_title": "Your photos shouldn’t stay trapped on aging drives or inside old libraries.",
+    "situation_body": "Family milestones and travel memories often end up locked inside legacy photo libraries, spread across old backup folders, or tied up in iCloud. Photo Archive brings them together into one clean, dependable archive you control.",
+    "pain_points": [
+      {
+        "title": "Legacy libraries feel locked away",
+        "desc": "Older iPhoto and Photos library packages hide years of originals inside complex folders that are risky to poke around in by hand."
+      },
+      {
+        "title": "Scattered folders across old drives",
+        "desc": "Years of camera imports, exports, and backups leave duplicates and unsorted folders spread across multiple drives."
+      },
+      {
+        "title": "Manual workflows invite mistakes",
+        "desc": "Copying originals by hand makes it easy to lose capture dates, split Live Photos apart, or miss files entirely."
+      }
+    ],
+    "solution_title": "One calm, structured archive workflow.",
+    "solution_body": "Choose your source, connect a dedicated external archive drive, and let Photo Archive organize your collection safely while keeping your source drives untouched.",
+    "highlights": [
+      {
+        "title": "Three sources, one archive",
+        "desc": "Rescue originals from legacy .photolibrary / Photos libraries, old folders, and iCloud Photos into Photos, LivePhotos, and Videos sorted by year and month."
+      },
+      {
+        "title": "Exact duplicate skipping",
+        "desc": "Automatically skips exact duplicates, preserves real capture dates, and places undated items safely in Unknown_Date/ so nothing is left behind."
+      },
+      {
+        "title": "Offline gallery you own",
+        "desc": "Browse by type, year, month, or camera inside the app — or open the offline gallery later in Safari on any Mac, even without Photo Archive installed."
+      },
+      {
+        "title": "Pause safely & optional backup",
+        "desc": "Pause, resume, or cancel without losing completed progress, and pair a matching MPB* drive for quiet background incremental backups."
+      }
+    ],
+    "steps": [
+      {
+        "step": "01",
+        "title": "Connect your archive drive",
+        "desc": "Connect a writable external drive named starting with MPA (for example, MPA-Photos) and pick your photo source."
+      },
+      {
+        "step": "02",
+        "title": "Select what to rescue",
+        "desc": "Check the folders, libraries, or iCloud years you want to archive. Source drives stay read-only during archiving."
+      },
+      {
+        "step": "03",
+        "title": "Archive & browse offline",
+        "desc": "Start archiving (pause or resume anytime), then explore your organized library inside the app or offline in Safari."
+      }
+    ],
+    "requirements": {
+      "Platform": "macOS 12 (Monterey) or later",
+      "Architecture": "Apple Silicon (M1 or newer)",
+      "License": "$29.90 paid license · 7-day free trial included"
+    },
+    "faqs": [
+      {
+        "q": "Does Photo Archive delete files from my source drive?",
+        "a": "No. Source drives remain read-only while scanning and archiving. Optional cleanup only runs after you review the verification summary and explicitly confirm."
+      },
+      {
+        "q": "Are Live Photos kept together?",
+        "a": "Yes. Still images and their paired motion videos are kept together in LivePhotos/ and remain playable inside the gallery."
+      },
+      {
+        "q": "Can I open my archived gallery without Photo Archive installed?",
+        "a": "Yes. Your archive drive includes a self-contained offline gallery (index.html) that opens directly in Safari on any Mac."
+      },
+      {
+        "q": "How do the 7-day trial and paid license work?",
+        "a": "Photo Archive is paid Mac software ($29.90) with a 7-day free trial. Every feature is unlocked during the trial, and a paid license activates offline on your Mac after first activation."
+      },
+      {
+        "q": "What languages are supported?",
+        "a": "Photo Archive supports both English and Simplified Chinese, automatically following your macOS language setting."
+      }
+    ]
+  },
+  "support": {
+    "lead": "Everything you need to set up your archive drive, rescue photos from three sources, and browse your offline gallery safely.",
+    "getting_started": [
+      {
+        "step": "01",
+        "title": "Prepare your archive drive",
+        "desc": "Format or select a writable external drive and name it starting with MPA (for example, MPA-Photos). Optionally prepare a second drive with the same suffix starting with MPB for background backups."
+      },
+      {
+        "step": "02",
+        "title": "Choose a source",
+        "desc": "Pick Photo Folders, Photos Library (.photoslibrary or legacy .photolibrary), or iCloud Photos in the Workspace tab."
+      },
+      {
+        "step": "03",
+        "title": "Select items & review space",
+        "desc": "Check the folders, libraries, or iCloud years you want to include. Check the available space indicator on your target archive drive."
+      },
+      {
+        "step": "04",
+        "title": "Start archiving",
+        "desc": "Click Start Archive. You can pause, resume, or safely cancel at any time while completed items are preserved."
+      },
+      {
+        "step": "05",
+        "title": "Browse your offline gallery",
+        "desc": "Switch to Gallery or click Open Gallery to browse by year, month, camera, or media type. You can also open index.html on the archive drive directly in Safari."
+      }
+    ],
+    "does": [
+      "Rescues photos, paired Live Photos, and videos from .photolibrary/.photoslibrary packages, folders, and iCloud Photos.",
+      "Organizes media into Photos/, LivePhotos/, and Videos/ by capture year and month.",
+      "Skips exact duplicate files automatically and preserves original capture dates.",
+      "Builds an offline gallery that works inside the app and directly in Safari.",
+      "Supports optional background incremental backup from MPA* to a matching MPB* drive."
+    ],
+    "does_not": [
+      "Does not modify or delete source files while scanning or archiving.",
+      "Does not write archived photo collections to your Mac’s internal drive.",
+      "Does not permanently delete files without confirmation (local cleanups go to Trash; iCloud cleanups go to Recently Deleted).",
+      "Does not delete original archived files when you hide items in the gallery.",
+      "Does not upload your photos or metadata to any third-party cloud service."
+    ],
+    "tips": [
+      {
+        "title": "Use a USB 3.0+ cable and port",
+        "desc": "If a drive connects at USB 2.0 speed (~40 MB/s real-world), switching to a USB 3.0 or faster cable/port speeds up large archives significantly."
+      },
+      {
+        "title": "Allow Photos access for iCloud",
+        "desc": "If iCloud years do not appear, enable Photo Archive in System Settings → Privacy & Security → Photos and click Refresh."
+      },
+      {
+        "title": "Repair instead of rebuilding",
+        "desc": "Use Maintenance → Repair Index & Thumbnails for fast incremental fixes; reserve Rebuild Index & Thumbnails for full rescans."
+      },
+      {
+        "title": "Keep a matching MPB* backup drive",
+        "desc": "Turn on the background backup switch in the toolbar so new archives mirror quietly to your matching MPB* drive."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Why doesn’t my external drive show up as an archive target?",
+        "a": "Archive target drives must be writable external drives whose volume name starts with MPA (such as MPA-Photos). Rename a dedicated drive and click Refresh."
+      },
+      {
+        "q": "Can I pause a long archive and continue later?",
+        "a": "Yes. Use Pause/Resume during an export, or cancel safely — completed items are already recorded and won’t be copied again."
+      },
+      {
+        "q": "Where do undated photos go?",
+        "a": "Items without a valid capture date are safely stored under Unknown_Date/ so nothing is skipped or lost."
+      },
+      {
+        "q": "What happens when I hide a photo in the gallery?",
+        "a": "Hiding only updates the gallery display list. Your original file on the archive drive stays completely untouched and can be restored anytime."
+      },
+      {
+        "q": "How do I switch between English and Simplified Chinese?",
+        "a": "Photo Archive follows your macOS system language automatically for both the app interface and the offline gallery."
+      }
+    ],
+    "activation_steps": [
+      "Connect to the internet on first launch to start your 7-day free trial automatically.",
+      "Open the Photo Archive menu → License… (or click the trial badge in the bottom-right footer).",
+      "Paste your NC-PA-xxxx-xxxx-xxxx license key and click Activate.",
+      "Once activated, your license works completely offline on this Mac with all features unlocked."
+    ]
+  }
+}

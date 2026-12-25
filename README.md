@@ -54,6 +54,7 @@ See [License Details](https://nelsoncode.com/license/?utm_source=github&utm_medi
 
 ## Support & Releases
 
+- **User Guide & FAQ**: [USER_GUIDE.md](./USER_GUIDE.md)
 - **Release Notes**: [CHANGELOG.md](./CHANGELOG.md) · [Releases](https://github.com/nelsoncode-mac/photo-archive/releases)
 - **Help & FAQ**: [nelsoncode.com/support/photo-archive](https://nelsoncode.com/support/photo-archive/?utm_source=github&utm_medium=repo&utm_campaign=photo-archive)
 - **Feedback**: [nelsoncode.com/feedback](https://nelsoncode.com/feedback/?utm_source=github&utm_medium=repo&utm_campaign=photo-archive)
